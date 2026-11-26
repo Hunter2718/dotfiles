@@ -6,7 +6,8 @@
     "custom/sep",
     "pulseaudio",
     "custom/sep",
-    "custom/brightnessctl"
+    "custom/brightnessctl",
+    "custom/sep"
   ],
   "modules-center": [
     "clock"
@@ -25,7 +26,9 @@
   ],
 
   "clock": {
-    "format-alt": "{:%Y-%m-%d}"
+    "interval": 1,
+    "format": "{:%H:%M:%S}",
+    "format-alt": "{:%H:%M}"
   },
   "cpu": {
     "format": "CPU: {usage}%",

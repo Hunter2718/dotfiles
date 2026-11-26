@@ -1,0 +1,63 @@
+#root.root {
+    --frame-bg: #16161e;
+    --frame-fg: #c0caf5;
+    --toolbar-bg: #16161e;
+    --tabs-normal-fg: #c0caf5;
+    --tabs-activated-bg: #24283b;
+    --tabs-activated-fg: #c0caf5;
+    --nav-btn-fg: #c0caf5;
+    --general-border-radius: 10px;
+    --general-margin: 6px;
+    --tabs-height: 40px;
+    --tabs-pinned-height: 44px;
+    --tabs-border-radius: 10px;
+    --tabs-margin: 10px;
+    --tabs-indent: 16px;
+    --tabs-inner-gap: 8px;
+    --tabs-font: 16pt "JetBrainsMono Nerd Font Mono";
+    --tabs-count-font: 10pt "JetBrainsMono Nerd Font Mono";
+    --tabs-color-layer-opacity: 0.08;
+    --tabs-activated-color-layer-opacity: 0.15;
+    --nav-btn-width: 36px;
+    --nav-btn-height: 36px;
+    --nav-btn-margin: 3px;
+    --nav-btn-active-shadow: none;
+}
+.Tab .body {
+    border-radius: 10px !important;
+}
+.Tab[data-active="true"] .body {
+    background-color: #24283b !important;
+    box-shadow: inset 0 0 0 1px #00bfff !important;
+    border: none !important;
+}
+.Tab:not([data-active="true"]):hover .body {
+    background-color: #24283b !important;
+}
+.Tab[data-discarded="true"]:not([data-active="true"]) .title {
+    opacity: 0.55;
+}
+.Tab[data-pin="true"] .body {
+    background-color: #24283b;
+}
+.NavigationBar .nav-item {
+    border-radius: 10px !important;
+}
+.NavigationBar .nav-item[data-active="true"] {
+    background-color: #24283b !important;
+    box-shadow: inset 0 0 0 1px #00bfff !important;
+}
+.NavigationBar .nav-item:hover {
+    background-color: #24283b;
+}
+.TabsPanel .new-tab-btn {
+    border-radius: 10px;
+    --ntb-btn-height: 40px;
+}
+.TabsPanel .new-tab-btn:hover {
+    background-color: #24283b;
+}
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #414868 transparent;
+}

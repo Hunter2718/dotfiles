@@ -1,0 +1,62 @@
+# Private configuration
+private/
+*.local
+*.local.*
+.env
+.env.*
+!.env.example
+
+# Browser databases
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.db
+
+# Firefox / LibreWolf profile data
+prefs.js
+profiles.ini
+installs.ini
+logins.json
+logins-backup.json
+extensions.json
+containers.json
+permissions.sqlite
+sessionstore.jsonlz4
+sessionstore-backups/
+storage/
+storage-sync-v2.sqlite
+browser-extension-data/
+cache2/
+startupCache/
+crashes/
+saved-telemetry-pings/
+extension-preferences.json
+extension-settings.json
+xulstore.json
+places.sqlite
+favicons.sqlite
+
+# Session exports
+*snapshot*.json
+*snapshot*.md
+*session-backup*
+
+# Private keys
+*.pem
+*.key
+*.key.pem
+*.keys
+id_rsa
+id_ed25519
+
+# Temporary files and archives
+*.zip
+*.tar.gz
+*.swp
+*.bak
+*~
+.cache/
+
+# Build artifacts for future Rust projects
+target/

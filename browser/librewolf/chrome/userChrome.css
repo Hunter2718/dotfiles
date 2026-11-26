@@ -1,0 +1,171 @@
+#TabsToolbar {
+    display: none !important;
+}
+
+#sidebar-panel-header {
+    display: none !important;
+}
+
+#sidebar-box {
+    padding-inline-start: 0px !important;
+}
+
+:root {
+    --rice-accent: #00bfff;
+    --rice-radius: 10px;
+    --rice-font: "JetBrainsMono Nerd Font Mono";
+    --rice-font-size: 16pt;
+}
+
+#navigator-toolbox {
+    font-family: var(--rice-font) !important;
+    font-size: var(--rice-font-size) !important;
+}
+
+#urlbar-input {
+    font-family: var(--rice-font) !important;
+    font-size: var(--rice-font-size) !important;
+}
+
+#urlbar-background,
+#searchbar,
+.toolbarbutton-icon,
+menupopup {
+    border-radius: var(--rice-radius) !important;
+}
+
+/* ========================================
+   TOKYO NIGHT - NAVIGATION TOOLBAR
+   ======================================== */
+
+:root {
+    --rice-bg: #16161e;
+    --rice-surface: #24283b;
+    --rice-fg: #c0caf5;
+    --rice-muted: #737da5;
+    --rice-border: #414868;
+    --rice-accent: #00bfff;
+    --rice-radius: 10px;
+    --rice-font: "JetBrainsMono Nerd Font Mono";
+    --rice-font-size: 16pt;
+}
+
+/* Toolbar */
+#navigator-toolbox,
+#nav-bar {
+    background-color: var(--rice-bg) !important;
+    color: var(--rice-fg) !important;
+    font-family: var(--rice-font) !important;
+    border: none !important;
+}
+
+#nav-bar {
+    padding: 6px 8px !important;
+    min-height: 54px !important;
+}
+
+/* Address bar theme variables */
+#urlbar {
+    --toolbar-field-background-color: var(--rice-surface);
+    --toolbar-field-color: var(--rice-fg);
+    --toolbar-field-border-color: var(--rice-border);
+
+    --toolbar-field-focus-background-color: var(--rice-surface);
+    --toolbar-field-focus-color: var(--rice-fg);
+    --toolbar-field-focus-border-color: var(--rice-accent);
+
+    --urlbarview-background-color-selected: var(--rice-border);
+    --urlbarview-background-color-hover: #343b58;
+    --urlbarview-text-color-selected: var(--rice-fg);
+}
+
+/* Address bar background */
+#urlbar-background,
+.urlbar-background,
+#searchbar {
+    background-color: var(--rice-surface) !important;
+    border: 1px solid var(--rice-border) !important;
+    border-radius: var(--rice-radius) !important;
+    box-shadow: none !important;
+}
+
+/* Focused address bar */
+#urlbar[focused="true"] #urlbar-background,
+#urlbar[focused="true"] .urlbar-background,
+#searchbar:focus-within {
+    border-color: var(--rice-accent) !important;
+    outline: none !important;
+    box-shadow: inset 0 0 0 1px var(--rice-accent) !important;
+}
+
+/* Address bar text */
+#urlbar-input {
+    font-family: var(--rice-font) !important;
+    font-size: var(--rice-font-size) !important;
+    color: var(--rice-fg) !important;
+    caret-color: var(--rice-accent) !important;
+}
+
+#urlbar-input::selection {
+    background-color: var(--rice-accent) !important;
+    color: var(--rice-bg) !important;
+}
+
+#urlbar-input::placeholder {
+    color: var(--rice-muted) !important;
+}
+
+/* Address bar dropdown */
+.urlbarView {
+    font-family: var(--rice-font) !important;
+    font-size: 12pt !important;
+    color: var(--rice-fg) !important;
+}
+
+.urlbarView-row-inner {
+    border-radius: 8px !important;
+    padding: 8px !important;
+}
+
+.urlbarView-row[selected] .urlbarView-row-inner,
+.urlbarView-row[aria-selected="true"] .urlbarView-row-inner {
+    background-color: var(--rice-border) !important;
+    color: var(--rice-fg) !important;
+}
+
+.urlbarView-row:not([selected]):hover .urlbarView-row-inner {
+    background-color: #343b58 !important;
+}
+
+.urlbarView-url {
+    color: #7aa2f7 !important;
+}
+
+/* Toolbar buttons */
+#nav-bar .toolbarbutton-1 {
+    --toolbarbutton-border-radius: var(--rice-radius);
+    --toolbarbutton-hover-background: var(--rice-surface);
+    --toolbarbutton-active-background: var(--rice-border);
+}
+
+#nav-bar .toolbarbutton-icon,
+#nav-bar .toolbarbutton-badge-stack {
+    border-radius: var(--rice-radius) !important;
+}
+
+/* Sidebar integration */
+#sidebar-box,
+#sidebar-main {
+    background-color: var(--rice-bg) !important;
+    color: var(--rice-fg) !important;
+}
+
+#sidebar-splitter {
+    background-color: var(--rice-border) !important;
+    border: none !important;
+    width: 1px !important;
+}
+
+* {
+    border-radius: 10px !important;
+}

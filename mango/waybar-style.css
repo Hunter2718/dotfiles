@@ -1,4 +1,4 @@
-@define-color bg    #1a1b26; 
+@define-color bg    rgba(26, 27, 38, 0.9); 
 @define-color fg    #c0caf5; 
 @define-color blk   #15161E; 
 @define-color red   #f7768e; 
@@ -56,6 +56,7 @@ button:hover {
 #disk,
 #network,
 #tray {
+    font-feature-settings: "tnum";
     padding: 0 8px;
     color: @white;
 }

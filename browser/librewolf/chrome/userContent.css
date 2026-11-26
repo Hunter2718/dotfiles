@@ -1,0 +1,209 @@
+/* Tokyo Night + cyan accent — LibreWolf internal pages only. */
+@-moz-document url-prefix("about:") {
+    :root {
+        color-scheme: dark !important;
+        --rice-font: "JetBrainsMono Nerd Font Mono", monospace;
+        --rice-font-size: 16pt;
+        --rice-radius: 10px;
+    }
+
+    /* Firefox component design tokens. */
+    * {
+        --text-color: #c0caf5 !important;
+        --color-accent-primary: #00bfff !important;
+        --color-accent-secondary: #7dcfff !important;
+        --text-color-accent-primary: #00bfff !important;
+        --text-color-accent-primary-selected: #1a1b26 !important;
+        --border-radius-small: 10px !important;
+        --border-radius-medium: 10px !important;
+        --border-radius-large: 10px !important;
+
+        --color-blue-0: #7aa2f7 !important;
+        --color-blue-10: #7aa2f7 !important;
+        --color-blue-20: #7aa2f7 !important;
+        --color-blue-30: #7aa2f7 !important;
+        --color-blue-40: #7aa2f7 !important;
+        --color-blue-50: #7aa2f7 !important;
+        --color-blue-60: #7aa2f7 !important;
+        --color-blue-70: #7aa2f7 !important;
+        --color-blue-80: #7aa2f7 !important;
+        --color-blue-90: #7aa2f7 !important;
+
+        --color-cyan-0: #00bfff !important;
+        --color-cyan-10: #00bfff !important;
+        --color-cyan-20: #00bfff !important;
+        --color-cyan-30: #00bfff !important;
+        --color-cyan-40: #00bfff !important;
+        --color-cyan-50: #00bfff !important;
+        --color-cyan-60: #00bfff !important;
+        --color-cyan-70: #00bfff !important;
+        --color-cyan-80: #00bfff !important;
+        --color-cyan-90: #00bfff !important;
+
+        --color-gray-0: #f0f3ff !important;
+        --color-gray-05: #e3e8ff !important;
+        --color-gray-10: #d5defb !important;
+        --color-gray-15: #c0caf5 !important;
+        --color-gray-20: #a9b1d6 !important;
+        --color-gray-25: #9aa5ce !important;
+        --color-gray-30: #8994ba !important;
+        --color-gray-35: #7985ad !important;
+        --color-gray-40: #737fa6 !important;
+        --color-gray-45: #687598 !important;
+        --color-gray-50: #565f89 !important;
+        --color-gray-55: #414868 !important;
+        --color-gray-60: #383e57 !important;
+        --color-gray-65: #343a52 !important;
+        --color-gray-70: #2f3549 !important;
+        --color-gray-75: #292e42 !important;
+        --color-gray-80: #24283b !important;
+        --color-gray-85: #1a1b26 !important;
+        --color-gray-90: #16161e !important;
+
+        --color-green-0: #9ece6a !important;
+        --color-green-10: #9ece6a !important;
+        --color-green-20: #9ece6a !important;
+        --color-green-30: #9ece6a !important;
+        --color-green-40: #9ece6a !important;
+        --color-green-50: #9ece6a !important;
+        --color-green-60: #9ece6a !important;
+        --color-green-70: #9ece6a !important;
+        --color-green-80: #9ece6a !important;
+        --color-green-90: #9ece6a !important;
+
+        --color-orange-0: #ff9e64 !important;
+        --color-orange-10: #ff9e64 !important;
+        --color-orange-20: #ff9e64 !important;
+        --color-orange-30: #ff9e64 !important;
+        --color-orange-40: #ff9e64 !important;
+        --color-orange-50: #ff9e64 !important;
+        --color-orange-60: #ff9e64 !important;
+        --color-orange-70: #ff9e64 !important;
+        --color-orange-80: #ff9e64 !important;
+        --color-orange-90: #ff9e64 !important;
+
+        --color-pink-0: #f7768e !important;
+        --color-pink-10: #f7768e !important;
+        --color-pink-20: #f7768e !important;
+        --color-pink-30: #f7768e !important;
+        --color-pink-40: #f7768e !important;
+        --color-pink-50: #f7768e !important;
+        --color-pink-60: #f7768e !important;
+        --color-pink-70: #f7768e !important;
+        --color-pink-80: #f7768e !important;
+        --color-pink-90: #f7768e !important;
+
+        --color-purple-0: #bb9af7 !important;
+        --color-purple-10: #bb9af7 !important;
+        --color-purple-20: #bb9af7 !important;
+        --color-purple-30: #bb9af7 !important;
+        --color-purple-40: #bb9af7 !important;
+        --color-purple-50: #bb9af7 !important;
+        --color-purple-60: #bb9af7 !important;
+        --color-purple-70: #bb9af7 !important;
+        --color-purple-80: #bb9af7 !important;
+        --color-purple-90: #bb9af7 !important;
+
+        --color-red-0: #f7768e !important;
+        --color-red-10: #f7768e !important;
+        --color-red-20: #f7768e !important;
+        --color-red-30: #f7768e !important;
+        --color-red-40: #f7768e !important;
+        --color-red-50: #f7768e !important;
+        --color-red-60: #f7768e !important;
+        --color-red-70: #f7768e !important;
+        --color-red-80: #f7768e !important;
+        --color-red-90: #f7768e !important;
+
+        --color-violet-0: #bb9af7 !important;
+        --color-violet-10: #bb9af7 !important;
+        --color-violet-20: #bb9af7 !important;
+        --color-violet-30: #bb9af7 !important;
+        --color-violet-40: #bb9af7 !important;
+        --color-violet-50: #bb9af7 !important;
+        --color-violet-60: #bb9af7 !important;
+        --color-violet-70: #bb9af7 !important;
+        --color-violet-80: #bb9af7 !important;
+        --color-violet-90: #bb9af7 !important;
+
+        --color-violet-desaturated-0: #9d7cd8 !important;
+        --color-violet-desaturated-10: #9d7cd8 !important;
+        --color-violet-desaturated-20: #9d7cd8 !important;
+        --color-violet-desaturated-30: #9d7cd8 !important;
+        --color-violet-desaturated-40: #9d7cd8 !important;
+        --color-violet-desaturated-50: #9d7cd8 !important;
+        --color-violet-desaturated-60: #9d7cd8 !important;
+        --color-violet-desaturated-70: #9d7cd8 !important;
+        --color-violet-desaturated-80: #9d7cd8 !important;
+        --color-violet-desaturated-90: #9d7cd8 !important;
+
+        --color-yellow-0: #e0af68 !important;
+        --color-yellow-10: #e0af68 !important;
+        --color-yellow-20: #e0af68 !important;
+        --color-yellow-30: #e0af68 !important;
+        --color-yellow-40: #e0af68 !important;
+        --color-yellow-50: #e0af68 !important;
+        --color-yellow-60: #e0af68 !important;
+        --color-yellow-70: #e0af68 !important;
+        --color-yellow-80: #e0af68 !important;
+        --color-yellow-90: #e0af68 !important;
+
+        --background-color-box: #24283b !important;
+        --background-color-box-info: #24283b !important;
+        --background-color-information: #292e42 !important;
+        --background-color-canvas: #1a1b26 !important;
+        --border-color: #414868 !important;
+        --border-color-deemphasized: #414868 !important;
+        --button-background-color-muted: #292e42 !important;
+        --button-text-color-ghost-disabled: #565f89 !important;
+        --button-border: 2px solid var(--border-color) !important;
+        --table-row-background-color-alternate: #24283b !important;
+        --table-background-color: var(--background-color-box) !important;
+        --table-border-color: var(--border-color) !important;
+        --table-header-background-color: #24283b !important;
+        --table-row-background-color: var(--background-color-canvas) !important;
+    }
+
+    /* Page and form styling. */
+    html, body {
+        background-color: #1a1b26 !important;
+        color: #c0caf5 !important;
+        font-family: var(--rice-font) !important;
+        font-size: var(--rice-font-size) !important;
+    }
+
+    button, input, select, textarea, .button {
+        font-family: var(--rice-font) !important;
+        font-size: inherit;
+    }
+
+    button, .button, input:not([type="checkbox"]):not([type="radio"]),
+    select, textarea, menulist, search-textbox, richlistbox,
+    .card, .card-container, .dialogBox, dialog {
+        border-radius: var(--rice-radius) !important;
+    }
+
+    button:not(:disabled):hover, .button:not([disabled]):hover {
+        background-color: #00bfff !important;
+        color: #1a1b26 !important;
+    }
+
+    /* New tab / home page variables. */
+    :root {
+        --newtab-background-color: #1a1b26 !important;
+        --newtab-background-color-secondary: #24283b !important;
+        --newtab-text-primary-color: #c0caf5 !important;
+        --newtab-text-secondary-color: #a9b1d6 !important;
+        --newtab-primary-action-background: #00bfff !important;
+        --newtab-border-color: #414868 !important;
+        --newtab-element-hover-color: #292e42 !important;
+    }
+}
+
+/* New-tab search and shortcuts. */
+@-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing") {
+    .search-wrapper .search-handoff-button,
+    .search-wrapper input, .top-site-outer .tile {
+        border-radius: 10px !important;
+    }
+}

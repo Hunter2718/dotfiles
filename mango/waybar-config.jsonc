@@ -95,7 +95,7 @@
   "custom/brightnessctl": {
     "format": "☀️{}",
     "exec": "brightnessctl -m | cut -d, -f4",
-    "interval": 0,
+    "interval": 1,
     "return-type": "text"
 }
 

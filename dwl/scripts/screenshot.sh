@@ -1,4 +1,4 @@
-#!/bin/env sh
+#!/usr/bin/env sh
 
 dir="$HOME/pictures/screenshots"
 mkdir -p "$dir" || exit 1
